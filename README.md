@@ -4,6 +4,8 @@
 
 Alejandro Reynoso · December 2026
 
+A research and teaching collection of the [AI for Finance Lab](https://alexdibol.github.io/ai_finance_lab/).
+
 [Enter the learning platform](https://alexdibol.github.io/how_intelligence_works/)
 
 ## Purpose
@@ -49,6 +51,7 @@ The materials are provided for educational and research purposes only, on an as-
 ## Repository structure
 
 - `docs/index.html`: umbrella landing page with links to the three collections.
+- `docs/logo.webp`: AI for Finance Lab logo displayed in the website header.
 - `docs/.nojekyll`: static GitHub Pages publishing marker.
 - `README.md`: project overview and disclosures.
 
