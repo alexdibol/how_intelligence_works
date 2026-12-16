@@ -8,6 +8,14 @@ A research and teaching collection of the [AI for Finance Lab](https://alexdibol
 
 [Enter the learning platform](https://alexdibol.github.io/how_intelligence_works/)
 
+## Umbrella monograph and visual overview
+
+[**How Intelligence Works — From attention to epistemic intelligence (PDF)**](docs/How_Intelligence_Works.pdf)
+
+The umbrella monograph brings the three collections together in a common framework, tracing the migration of decisions from the designer into the system, the role of independent checking, and the distinct mechanisms of failure. It examines the prospective transition from general to epistemic intelligence without claiming these capabilities have been established.
+
+[View the accompanying infographic](docs/How_Intelligence_Works_Infographic.webp).
+
 ## Purpose
 
 Artificial intelligence is increasingly a partner in professional inquiry and decision-making. To collaborate with it responsibly, we need to understand how it evolved, what happens when we interact with a reasoning model, and what additional capabilities might enable machines to advance knowledge rather than merely retrieve or combine it.
@@ -52,6 +60,8 @@ The materials are provided for educational and research purposes only, on an as-
 
 - `docs/index.html`: umbrella landing page with links to the three collections.
 - `docs/logo.webp`: AI for Finance Lab logo displayed in the website header.
+- `docs/How_Intelligence_Works.pdf`: complete umbrella monograph.
+- `docs/How_Intelligence_Works_Infographic.webp`: visual overview of the pedagogical sequence.
 - `docs/.nojekyll`: static GitHub Pages publishing marker.
 - `README.md`: project overview and disclosures.
 
