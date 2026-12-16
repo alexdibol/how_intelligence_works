@@ -8,11 +8,13 @@ A research and teaching collection of the [AI for Finance Lab](https://alexdibol
 
 [Enter the learning platform](https://alexdibol.github.io/how_intelligence_works/)
 
-## Umbrella monograph and visual overview
+## Umbrella monograph, audio lecture and visual overview
 
 [**How Intelligence Works — From attention to epistemic intelligence (PDF)**](docs/How_Intelligence_Works.pdf)
 
 The umbrella monograph brings the three collections together in a common framework, tracing the migration of decisions from the designer into the system, the role of independent checking, and the distinct mechanisms of failure. It examines the prospective transition from general to epistemic intelligence without claiming these capabilities have been established.
+
+[**Listen to the complete umbrella audio lecture (WAV)**](https://drive.google.com/file/d/1EGfXNRjk1YQKnW2v-b-cpB1kg9tmTRaW/view) — an English-language lecture accompanying the monograph.
 
 [View the accompanying infographic](docs/How_Intelligence_Works_Infographic.webp).
 
