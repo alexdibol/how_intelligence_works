@@ -10,25 +10,27 @@ Alejandro Reynoso · December 2026
 
 Artificial intelligence is increasingly a partner in professional inquiry and decision-making. To collaborate with it responsibly, we need to understand how it evolved, what happens when we interact with a reasoning model, and what additional capabilities might enable machines to advance knowledge rather than merely retrieve or combine it.
 
-This umbrella project brings together three complementary research and teaching collections. They are intended to be explored in sequence, moving from the evolution of AI to the inner workings of a reasoning model and finally to the frontier of advanced intelligence. Each collection offers its own learning ladder, combining accessible visual explanations with handbooks, monographs, audio lectures and practical computational laboratories.
+This umbrella project brings together three complementary research and teaching collections in a powerful pedagogical sequence: the past and present of AI, a deep dive into the inner workings of today's reasoning models, and an exploration of the future of intelligence. The objective is to understand where the models we use every day come from, how they work, what their limitations are, and where they may take us next.
+
+Readers choose their own level of proficiency. Each collection offers a learning ladder combining approachable comics and visual explanations, handbooks, monographs, audio lectures and hands-on computational laboratories. No technical background is necessary to begin; readers who wish to develop deeper proficiency can progress towards experiments, simulations and code.
 
 ## The three stages
 
 ### 1. [The Road to Artificial Intelligence](https://alexdibol.github.io/road_to_ai/)
 
-**From BERT to agentic intelligence.**
+**Past and present — from BERT to agentic intelligence.**
 
 Explore how the objectives of machine learning evolved from predicting missing words and continuing text to preference alignment, structured reasoning and autonomous task execution. The collection examines BERT, transformers, GPT-2, fine-tuning, DeepSeek-R1, Claude Haiku 5.5 and agentic architectures, with practical examples for financial practitioners.
 
 ### 2. [Inside the Mind of AI](https://alexdibol.github.io/inside_mind_of_ai/)
 
-**Understanding Claude Haiku 5.5, our intelligent reasoning partner.**
+**Present — a deep dive into Claude Haiku 5.5, our intelligent reasoning partner.**
 
 Beginning with an interview conducted with the AI itself, this collection examines architecture, training data, learning, reasoning and inference through illustrated explanations, a professional handbook, a monograph and six computational notebooks. The interview is a pedagogical device, not an independent audit of the proprietary model.
 
 ### 3. [Advanced Intelligence: The Endogenous Frontier](https://alexdibol.github.io/advanced_intelligence/)
 
-**From general intelligence towards epistemic intelligence and autonomous inquiry.**
+**Future — from artificial general intelligence (AGI) towards epistemic intelligence and autonomous inquiry.**
 
 Explore the distinction between breadth (mobilising existing knowledge), depth (questioning and rebuilding frameworks when existing assumptions fail), and autonomy (deciding when and how to pursue inquiry). Ten laboratories move from axiomatic inventories and anomalies to the Einstein trials and financial markets. The collection investigates what would be required for AI to advance knowledge and does not claim that current models have achieved AGI or epistemic intelligence.
 
