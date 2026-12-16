@@ -1,1 +1,55 @@
-# how_intelligence_works
+# How Intelligence Works
+
+**A three-stage pedagogical journey into the origins, mechanisms and frontiers of artificial intelligence.**
+
+Alejandro Reynoso · December 2026
+
+[Enter the learning platform](https://alexdibol.github.io/how_intelligence_works/)
+
+## Purpose
+
+Artificial intelligence is increasingly a partner in professional inquiry and decision-making. To collaborate with it responsibly, we need to understand how it evolved, what happens when we interact with a reasoning model, and what additional capabilities might enable machines to advance knowledge rather than merely retrieve or combine it.
+
+This umbrella project brings together three complementary research and teaching collections. They are intended to be explored in sequence, moving from the evolution of AI to the inner workings of a reasoning model and finally to the frontier of advanced intelligence. Each collection offers its own learning ladder, combining accessible visual explanations with handbooks, monographs, audio lectures and practical computational laboratories.
+
+## The three stages
+
+### 1. [The Road to Artificial Intelligence](https://alexdibol.github.io/road_to_ai/)
+
+**From BERT to agentic intelligence.**
+
+Explore how the objectives of machine learning evolved from predicting missing words and continuing text to preference alignment, structured reasoning and autonomous task execution. The collection examines BERT, transformers, GPT-2, fine-tuning, DeepSeek-R1, Claude Haiku 5.5 and agentic architectures, with practical examples for financial practitioners.
+
+### 2. [Inside the Mind of AI](https://alexdibol.github.io/inside_mind_of_ai/)
+
+**Understanding Claude Haiku 5.5, our intelligent reasoning partner.**
+
+Beginning with an interview conducted with the AI itself, this collection examines architecture, training data, learning, reasoning and inference through illustrated explanations, a professional handbook, a monograph and six computational notebooks. The interview is a pedagogical device, not an independent audit of the proprietary model.
+
+### 3. [Advanced Intelligence: The Endogenous Frontier](https://alexdibol.github.io/advanced_intelligence/)
+
+**From general intelligence towards epistemic intelligence and autonomous inquiry.**
+
+Explore the distinction between breadth (mobilising existing knowledge), depth (questioning and rebuilding frameworks when existing assumptions fail), and autonomy (deciding when and how to pursue inquiry). Ten laboratories move from axiomatic inventories and anomalies to the Einstein trials and financial markets. The collection investigates what would be required for AI to advance knowledge and does not claim that current models have achieved AGI or epistemic intelligence.
+
+## How to use this collection
+
+Begin with the first collection to establish a conceptual foundation, continue to the second for a deeper understanding of reasoning models, and use the third to explore the future of intelligent inquiry. Each collection is also designed to be explored independently by executives, financial practitioners, educators, researchers and other professionals.
+
+## Generative AI disclosure, human authorship and responsibility
+
+Generative AI tools were used in the preparation and production of some educational materials, including, where applicable, written explanations, illustrations, translations, audio, computational examples and code.
+
+Alejandro Reynoso retains intellectual agency, pedagogical and editorial direction, supervision and responsibility for the published materials. Generative AI is an assisting tool, not an author or independently accountable contributor. Its use does not transfer or diminish human accountability.
+
+The materials are provided for educational and research purposes only, on an as-is basis. They may contain errors or limitations and should not be treated as financial, investment, legal or other professional advice. Simulations are illustrative, not validated production systems or exact reproductions of proprietary models. Readers should independently verify claims and results before consequential application. References to models, providers and platforms are descriptive and do not imply sponsorship, affiliation or endorsement; third-party rights remain with their respective owners.
+
+## Repository structure
+
+- `docs/index.html`: umbrella landing page with links to the three collections.
+- `docs/.nojekyll`: static GitHub Pages publishing marker.
+- `README.md`: project overview and disclosures.
+
+The website is designed for GitHub Pages publication from the `main` branch and `/docs` directory. Original learning materials are maintained in the individual collections and linked from their respective landing pages.
+
+Copyright © 2026 Alejandro Reynoso.
