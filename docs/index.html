@@ -24,6 +24,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .hero h1{font:500 clamp(43px,6.5vw,78px)/1.06 Georgia,serif;letter-spacing:-.025em;margin:0 0 18px;max-width:1050px}
 .hero h1 em{font-style:normal;color:var(--gold-soft)}
 .intro{font:21px/1.55 Georgia,serif;color:#e0e8f0;max-width:920px;margin:0}
+.intro.proficiency{margin-top:17px;font:16px/1.7 Inter,"Segoe UI",Arial,sans-serif;color:#d5e1ed;max-width:920px}
 .journey{padding:47px 0 56px}
 .journey h2{font:500 clamp(27px,3.2vw,40px)/1.16 Georgia,serif;color:var(--navy);margin:0 0 24px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
@@ -36,6 +37,11 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .description{font-size:15px;color:#536578;margin:0 0 23px}
 .enter{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:15px;color:var(--navy);font-size:12px;letter-spacing:.055em;font-weight:800;text-transform:uppercase}
 .enter span{font-size:20px;color:#886b28;font-weight:500}
+.disclosure{border-top:1px solid var(--line);padding:32px 0 38px;color:var(--muted);font-size:13px;line-height:1.65}
+.disclosure h2{font:500 24px/1.3 Georgia,serif;color:var(--navy);margin:0 0 15px}
+.disclosure p{max-width:1050px;margin:0 0 12px}
+.disclosure p:last-child{margin-bottom:0}
+.disclosure strong{color:var(--ink)}
 footer{background:#041426;color:#cbd6e0;padding:25px 0;font-size:13px}
 @media(max-width:850px){.cards{grid-template-columns:1fr}.card{padding:23px}.journey{padding:42px 0}.hero{padding:55px 0}.card h3{margin-top:10px}}
 @media(max-width:480px){.wrap{width:calc(100% - 28px)}.hero .intro{font-size:18px}.hero h1{font-size:43px}}
@@ -47,35 +53,42 @@ footer{background:#041426;color:#cbd6e0;padding:25px 0;font-size:13px}
 <main>
 <section class="hero"><div class="wrap">
 <h1>How Intelligence <em>Works</em></h1>
-<p class="intro">A journey into the nature of artificial intelligence: how it evolved, how it reasons and where it may go next. Three connected collections equip professionals to understand AI, collaborate with it responsibly and explore the frontier of knowledge.</p>
+<p class="intro">To work intelligently and responsibly with AI, we must understand more than how to prompt it. This collection takes you through a powerful pedagogical sequence: the past and present of artificial intelligence, a deep dive into the mechanics of today’s reasoning models, and the future of intelligence itself.</p>
+<p class="intro proficiency">Choose your own level of proficiency. Begin with illustrated explanations, deepen your understanding through handbooks and monographs, listen to lectures, or explore the underlying mechanisms through hands-on computational laboratories. The objective is to understand where the models you use every day come from, how they work, what their limitations are and where they may take us next.</p>
 </div></section>
 <section class="journey" aria-labelledby="journey-title"><div class="wrap">
 <h2>The learning journey</h2>
 <div class="cards">
 <a class="card" href="https://alexdibol.github.io/road_to_ai/">
-<div class="stage">01 · Origins</div>
+<div class="stage">01 · Past and present</div>
 <h3>The Road to Artificial Intelligence</h3>
 <p class="subtitle">From BERT to agentic intelligence</p>
 <p class="description">Trace how transformers, training objectives, preference learning and reasoning models paved the way for agents that plan, use tools and act.</p>
 <div class="enter">Explore collection <span aria-hidden="true">→</span></div>
 </a>
 <a class="card" href="https://alexdibol.github.io/inside_mind_of_ai/">
-<div class="stage">02 · Mechanisms</div>
+<div class="stage">02 · Present — a deep dive</div>
 <h3>Inside the Mind of AI</h3>
 <p class="subtitle">Understanding Claude Haiku 5.5</p>
 <p class="description">Enter an interview with an intelligent reasoning partner to explore language-model architecture, training, inference and the limits of its reasoning.</p>
 <div class="enter">Explore collection <span aria-hidden="true">→</span></div>
 </a>
 <a class="card" href="https://alexdibol.github.io/advanced_intelligence/">
-<div class="stage">03 · Frontiers</div>
+<div class="stage">03 · Future</div>
 <h3>Advanced Intelligence</h3>
 <p class="subtitle">The Endogenous Frontier</p>
-<p class="description">Explore the journey beyond general intelligence towards epistemic intelligence: questioning assumptions, discovering new knowledge and pursuing autonomous inquiry.</p>
+<p class="description">Explore what may lie beyond artificial general intelligence (AGI): epistemic intelligence capable of questioning assumptions, discovering new knowledge and pursuing autonomous inquiry.</p>
 <div class="enter">Explore collection <span aria-hidden="true">→</span></div>
 </a>
 </div>
 </div></section>
+<section class="disclosure" aria-labelledby="disclosure-title"><div class="wrap">
+<h2 id="disclosure-title">Authorship, disclosure and accountability</h2>
+<p><strong>Generative AI disclosure.</strong> Generative AI tools were used in the preparation and production of some educational materials, including, where applicable, written explanations, illustrations, translations, audio presentations, computational examples and code. Intellectual agency, pedagogical and editorial direction, supervision and responsibility for the published materials remain with Alejandro Reynoso. AI assistance does not transfer or diminish human accountability; AI is not an author.</p>
+<p><strong>Educational-use disclaimer.</strong> The materials are provided for educational and research purposes on an as-is basis, without warranties of accuracy, completeness or fitness for a particular purpose. Examples and simulations are illustrative, not validated production systems or exact reconstructions of proprietary models. The exploration of future intelligence is not a claim that AGI or epistemic intelligence has been achieved. Readers should independently verify claims and results, exercise professional judgment, and observe confidentiality and applicable institutional policies. Nothing in this collection constitutes financial, investment, legal or other professional advice.</p>
+<p><strong>Independence and rights.</strong> References to third-party models, products and platforms are descriptive and do not imply sponsorship, affiliation or endorsement. Third-party names, trademarks and intellectual property remain the property of their respective owners.</p>
+</div></section>
 </main>
-<footer><div class="wrap">© 2026 Alejandro Reynoso · Independent research and teaching</div></footer>
+<footer><div class="wrap">Copyright © 2026 Alejandro Reynoso · Independent research and teaching</div></footer>
 </body>
 </html>
