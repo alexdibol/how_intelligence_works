@@ -46,6 +46,16 @@ Beginning with an interview conducted with the AI itself, this collection examin
 
 Explore the distinction between breadth (mobilising existing knowledge), depth (questioning and rebuilding frameworks when existing assumptions fail), and autonomy (deciding when and how to pursue inquiry). Ten laboratories move from axiomatic inventories and anomalies to the Einstein trials and financial markets. The collection investigates what would be required for AI to advance knowledge and does not claim that current models have achieved AGI or epistemic intelligence.
 
+## Further study
+
+Extend the first two stages through three dedicated modules:
+
+- **1.1 · [From Text to Judgment](https://alexdibol.github.io/road_to_ai/further-study/from-text-to-judgment.html)** — The Road to Artificial Intelligence. Trace the evolution of training from text prediction to instruction, reasoning practice and action.
+- **2.1 · [The Engine and the Vehicle](https://alexdibol.github.io/inside_mind_of_ai/further-study/engine-and-vehicle.html)** — Inside the Mind of AI. Understand the distinction between the interchangeable model engine and the application that provides tools, context and orchestration.
+- **2.2 · [The Claude Toolbox](https://alexdibol.github.io/inside_mind_of_ai/further-study/claude-toolbox.html)** — Inside the Mind of AI. Compare isolated models, vendor-provided tools and institutional tooling, then build a hands-on tool-use workflow.
+
+Each module offers a handbook, monograph and complete English audio class; the training and toolbox modules also provide computational notebooks.
+
 ## How to use this collection
 
 Begin with the first collection to establish a conceptual foundation, continue to the second for a deeper understanding of reasoning models, and use the third to explore the future of intelligent inquiry. Each collection is also designed to be explored independently by executives, financial practitioners, educators, researchers and other professionals.
