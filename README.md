@@ -54,7 +54,7 @@ Extend the first two stages through three dedicated modules:
 - **2.1 · [The Engine and the Vehicle](https://alexdibol.github.io/inside_mind_of_ai/further-study/engine-and-vehicle.html)** — Inside the Mind of AI. Understand the distinction between the interchangeable model engine and the application that provides tools, context and orchestration.
 - **2.2 · [The Claude Toolbox](https://alexdibol.github.io/inside_mind_of_ai/further-study/claude-toolbox.html)** — Inside the Mind of AI. Compare isolated models, vendor-provided tools and institutional tooling, then build a hands-on tool-use workflow.
 
-Each module offers a handbook, monograph and complete English audio class; the training and toolbox modules also provide computational notebooks.
+Each module offers a handbook, monograph, complete English audio class and computational notebook.
 
 ## How to use this collection
 
